@@ -127,25 +127,25 @@
   },
   {
     "id": "doc_022",
-    "name_fa": "دکتر عاطفه صادقیان جوان",
-    "specialty_fa": "دندانپزشکی",
-    "status": "active"
-  },
-  {
-    "id": "doc_023",
     "name_fa": "دکتر علی باقری",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_024",
+    "id": "doc_023",
     "name_fa": "دکتر علی دهقانی ناژوانی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_025",
+    "id": "doc_024",
     "name_fa": "دکتر علی محمد صالحی",
+    "specialty_fa": "دندانپزشکی",
+    "status": "active"
+  },
+  {
+    "id": "doc_025",
+    "name_fa": "دکتر علیرضا رجبیان",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
