@@ -259,19 +259,7 @@
   },
   {
     "id": "doc_044",
-    "name_fa": "دکتر کریم زاده",
-    "specialty_fa": "پوست و مو",
-    "status": "active"
-  },
-  {
-    "id": "doc_045",
     "name_fa": "دکتر کسری بهداد",
-    "specialty_fa": "پوست و مو",
-    "status": "active"
-  },
-  {
-    "id": "doc_046",
-    "name_fa": "دکتر یاسمن خسروی",
     "specialty_fa": "پوست و مو",
     "status": "active"
   }

@@ -241,90 +241,84 @@
   },
   {
     "id": "doc_041",
-    "name_fa": "دکتر مریم ایزدی",
-    "specialty_fa": "دندانپزشکی",
-    "status": "active"
-  },
-  {
-    "id": "doc_042",
     "name_fa": "دکتر مریم رسولی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_043",
+    "id": "doc_042",
     "name_fa": "دکتر مریم صاکی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_044",
+    "id": "doc_043",
     "name_fa": "دکتر مریم صلاحی اردکانی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_045",
+    "id": "doc_044",
     "name_fa": "دکتر مصطفی گواهی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_046",
+    "id": "doc_045",
     "name_fa": "دکتر معین هنرور",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_047",
+    "id": "doc_046",
     "name_fa": "دکتر مهران رحیمی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_048",
+    "id": "doc_047",
     "name_fa": "دکتر مهسا نعمانی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_049",
+    "id": "doc_048",
     "name_fa": "دکتر مینا محقق",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_050",
+    "id": "doc_049",
     "name_fa": "دکتر مینا هاشمی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_051",
+    "id": "doc_050",
     "name_fa": "دکتر نگین اثنی عشری",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_052",
+    "id": "doc_051",
     "name_fa": "دکتر پریا کرایی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_053",
+    "id": "doc_052",
     "name_fa": "دکتر کیخایی ،طبقه",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_054",
+    "id": "doc_053",
     "name_fa": "دکتر گلناز امامی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
   },
   {
-    "id": "doc_055",
+    "id": "doc_054",
     "name_fa": "دکتر یاسمین قهرمانی",
     "specialty_fa": "دندانپزشکی",
     "status": "active"
