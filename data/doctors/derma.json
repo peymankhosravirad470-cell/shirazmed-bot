@@ -244,5 +244,11 @@
     "name_fa": "دکتر کسری بهداد",
     "specialty_fa": "پوست و مو",
     "status": "active"
+  },
+  {
+    "id": "doc_042",
+    "name_fa": "دکتر یاسمن خسروی",
+    "specialty_fa": "پوست و مو",
+    "status": "active"
   }
 ]
