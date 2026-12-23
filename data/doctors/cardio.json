@@ -247,12 +247,18 @@
   },
   {
     "id": "doc_042",
-    "name_fa": "دکتر پویان دهقانی",
+    "name_fa": "دکتر پنجه طلا",
     "specialty_fa": "قلب و عروق",
     "status": "active"
   },
   {
     "id": "doc_043",
+    "name_fa": "دکتر پویان دهقانی",
+    "specialty_fa": "قلب و عروق",
+    "status": "active"
+  },
+  {
+    "id": "doc_044",
     "name_fa": "دکتر کامران جمشیدی",
     "specialty_fa": "قلب و عروق",
     "status": "active"
